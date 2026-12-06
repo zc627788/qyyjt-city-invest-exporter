@@ -1,0 +1,19 @@
+# Credentials & local config
+config/accounts.json
+.env
+
+# Runtime outputs & databases
+output/
+*.db
+*.db-shm
+*.db-wal
+*.xlsx
+*.csv
+*.jsonl
+*.log
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
